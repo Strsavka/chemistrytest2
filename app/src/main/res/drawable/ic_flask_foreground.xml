@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Колба -->
+    <path
+        android:fillColor="#FF4A90E2"
+        android:pathData="M34,20 L74,20 L74,32 C74,32 80,38 80,44 L80,80 C80,90 68,98 54,98 C40,98 28,90 28,80 L28,44 C28,38 34,32 34,32 L34,20 Z" />
+
+    <!-- Жидкость -->
+    <path
+        android:fillColor="#FF50E3C2"
+        android:pathData="M38,48 L70,48 L70,76 C70,84 62,92 54,92 C46,92 38,84 38,76 L38,48 Z" />
+
+    <!-- Пузырьки в жидкости (рисуем круги через path) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M48,64 A3,3 0 1,1 48,64 Z" />
+
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M58,58 A2.5,2.5 0 1,1 58,58 Z" />
+
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M66,70 A2,2 0 1,1 66,70 Z" />
+
+    <path
+        android:fillColor="#80FFFFFF"
+        android:pathData="M42,72 A2,2 0 1,1 42,72 Z" />
+
+    <!-- Горлышко колбы -->
+    <path
+        android:fillColor="#FF2C3E50"
+        android:pathData="M46,20 L62,20 L62,30 L46,30 Z" />
+
+    <!-- Блик на стекле -->
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M40,28 L50,28 L50,34 L40,34 Z" />
+
+    <!-- Капли вокруг колбы -->
+    <path
+        android:fillColor="#FF50E3C2"
+        android:pathData="M84,32 L90,32 L87,38 Z" />
+
+    <path
+        android:fillColor="#FF4A90E2"
+        android:pathData="M92,28 L98,28 L95,34 Z" />
+
+    <path
+        android:fillColor="#FF50E3C2"
+        android:pathData="M18,34 L24,34 L21,40 Z" />
+
+    <!-- Химические молекулы (декоративные) -->
+    <path
+        android:fillColor="#FF50E3C2"
+        android:pathData="M12,80 A2,2 0 1,1 12,80 Z" />
+
+    <path
+        android:fillColor="#FF4A90E2"
+        android:pathData="M16,76 A1.8,1.8 0 1,1 16,76 Z" />
+
+    <path
+        android:fillColor="#FF50E3C2"
+        android:pathData="M96,86 A2.2,2.2 0 1,1 96,86 Z" />
+
+    <path
+        android:fillColor="#FF4A90E2"
+        android:pathData="M100,82 A2,2 0 1,1 100,82 Z" />
+</vector>

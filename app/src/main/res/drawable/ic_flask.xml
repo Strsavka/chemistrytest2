@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Колба -->
+    <path
+        android:fillColor="#FF4A90E2"
+        android:pathData="M9,4 L15,4 L15,7 C15,7 16,8 16,9 L16,18 C16,19.66 14.66,21 13,21 L11,21 C9.34,21 8,19.66 8,18 L8,9 C8,8 9,7 9,7 L9,4 Z" />
+
+    <!-- Жидкость -->
+    <path
+        android:fillColor="#FF50E3C2"
+        android:pathData="M10,12 L14,12 L14,16 C14,17.1 13.1,18 12,18 C10.9,18 10,17.1 10,16 L10,12 Z" />
+
+    <!-- Пузырьки (рисуем круги через path) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11.5,9 A0.5,0.5 0 1,1 11.5,9 Z" />
+
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12.5,8 A0.4,0.4 0 1,1 12.5,8 Z" />
+
+    <!-- Горлышко колбы -->
+    <path
+        android:fillColor="#FF2C3E50"
+        android:pathData="M11,4 L13,4 L13,5 L11,5 Z" />
+
+    <!-- Блик -->
+    <path
+        android:fillColor="#80FFFFFF"
+        android:pathData="M9.5,6 L10.5,6 L10.5,7 L9.5,7 Z" />
+</vector>
